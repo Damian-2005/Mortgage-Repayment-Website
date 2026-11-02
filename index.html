@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="">
+        <div class="input-section">
+            <form>
+                <div class="form-heading">
+                    <h1>Mortgage Calculator</h1>
+                    <button type="reset">Clear All</button>
+                </div>
+                    <label for="mortgage-amount">Mortgage Amount</label>
+                    <div class="input">
+                        <span class="unit">£</span>
+                        <input type="number" id="mortgage-amount">
+                    </div>
+                
+                    <label for="mortgage-term">Mortgage Term</label>
+                    <div class="input">
+                        <input type="number" id="mortgage-term">
+                        <span class="unit">years</span>
+                    </div>
+                    <label for="interest-rate">Interest Rate</label>
+                    <div class="input">
+                        <input type="number" id="interest-rate" step="any">
+                        <span class="unit">%</span>
+                    </div>
+                    <fieldset>
+                        <legend>Mortgage Type</legend>
+                        <label class="radio-box">
+                            <input type="radio" id="repayment" name="mortgage-type">
+                            <span>Repayment</span>
+                        </label>    
+                        <label class="radio-box">    
+                            <input type="radio" id="interest-only" name="mortgage-type">
+                            <span>Interest Only</span>
+                        </label>
+                    </fieldset>
+                <button type="submit"><img src="/assets/images/icon-calculator.svg" alt=""> Calculate Repayment</button>
+            </form>   
+        </div>
+        <div class="output-section">
+            <img src="/assets/images/illustration-empty.svg">
+            <h2>Results shown here</h2>
+            <p>Complete the form and click "calculate repayments" to see what your monthly repayments would be.</p>
+        </div>
+    </div>
+    <footer> 
+    <p>Challenge on <a href="#">Frontend Mentor</a> by <a href="#">Damian</a></p>
+    </footer>
+</body>
+</html>
