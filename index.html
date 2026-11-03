@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./styles.css"></link>
 </head>
 <body>
     <div class="">
@@ -14,18 +15,18 @@
                     <button type="reset">Clear All</button>
                 </div>
                     <label for="mortgage-amount">Mortgage Amount</label>
-                    <div class="input">
+                    <div class="left-input">
                         <span class="unit">£</span>
                         <input type="number" id="mortgage-amount">
                     </div>
                 
                     <label for="mortgage-term">Mortgage Term</label>
-                    <div class="input">
+                    <div class="right-input">
                         <input type="number" id="mortgage-term">
                         <span class="unit">years</span>
                     </div>
                     <label for="interest-rate">Interest Rate</label>
-                    <div class="input">
+                    <div class="right-input">
                         <input type="number" id="interest-rate" step="any">
                         <span class="unit">%</span>
                     </div>
@@ -40,13 +41,25 @@
                             <span>Interest Only</span>
                         </label>
                     </fieldset>
-                <button type="submit"><img src="/assets/images/icon-calculator.svg" alt=""> Calculate Repayment</button>
+                <button type="submit"><img src="/assets/images/icon-calculator.svg" alt=""> Calculate Repayments</button>
             </form>   
         </div>
         <div class="output-section">
-            <img src="/assets/images/illustration-empty.svg">
+            <img class="calculator-icon" src="/assets/images/illustration-empty.svg">
             <h2>Results shown here</h2>
             <p>Complete the form and click "calculate repayments" to see what your monthly repayments would be.</p>
+            <div class="display-results">
+                <h2>Your results</h2>
+                <p>
+                    Your results are shown below based on the information you provided. To adjust the results. edit the form and click "calculate repayments" again.
+                </p>
+                <div class="results-card">
+                    <p>Your monthly repayments</p>
+                    <p>&pound;1,791.74</p>
+                    <p>Total you'll repay over the term</p>
+                    <p>&pound;539,322.94</p>
+                </div>                    
+            </div>
         </div>
     </div>
     <footer> 

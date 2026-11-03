@@ -10,9 +10,115 @@
 }
 @font-face {
     font-family: 'PlusJarkataSans';
-    src: url("./assets/fonts/PlusJakartaSans-VariableFont_wght.ttf");
+    src: url("/assets/fonts/PlusJakartaSans-VariableFont_wght.ttf");
 }
 @font-face {
     font-family: 'PlusJarkataSans2';
     src: url("./assets/fonts/PlusJakartaSans-Italic-VariableFont_wght.ttf");
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'PlusJarkataSans',sans-serif;
+    background-color: var(--white);
+}
+.form-heading{
+    display: flex;
+    flex-direction: column;
+
+}
+button[type="reset"]{
+    width: 20%;
+    font-size: 1.2rem;
+    border: none;
+    background-color: var(--white);
+    color: var(--blue3);
+    text-decoration: underline;
+    margin-top: 20px;
+    text-align: left;
+}
+.input-section{
+    margin:20px;
+}
+.right-input,
+.left-input{
+    border: 2px solid var(--blue2);
+    display: flex;
+    height: 45px;
+    justify-content: space-between;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.unit{
+    background-color: var(--blue0);
+    display: flex;
+    align-items: center;
+    color: var(--blue2);
+    padding: 10px;
+    font-weight: 800;
+}
+input[type="number"]{
+    border: none;
+    width: 100%;
+    padding: 15px;
+    color: var(--blue4);
+    font-weight: 900;
+    font-family: 'PlusJarkataSans';
+    font-size: 1.1rem;
+}
+fieldset{
+    border:none;
+    display: flex;
+    flex-direction: column;
+}
+fieldset label{
+    border: 2px solid var(--blue2);
+    margin-bottom: 10px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    gap: 10px; 
+    font-weight: 800;
+    color: var(--blue4);
+    border-radius: 4px;
+}
+
+button[type="submit"]{
+    width: 100%;
+    height: 45px;
+    border-radius: 20px;
+    background-color: var(--lime);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--blue4);
+    gap: 10px;
+    border: 1px solid var(--lime);
+    margin-top: 10px;
+}
+input[type=radio]{
+    accent-color: var(--lime);
+    width: 18px;
+    height: 18px;
+}
+
+.output-section{
+    background-color: var(--blue4);
+    display: flex;
+    flex-direction: column;
+    color: white;
+    text-align: center;
+}
+.display-results{
+    display: none;
+}
+.calculator-icon{
+    width: 250px;
 }
