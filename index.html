@@ -7,62 +7,64 @@
     <link rel="stylesheet" href="./styles.css"></link>
 </head>
 <body>
-    <div class="container">
-        <div class="input-section">
-            <form>
-                <div class="form-heading">
-                    <h1>Mortgage Calculator</h1>
-                    <button type="reset">Clear All</button>
+    <div class="test-container">
+        <div class="container">
+            <div class="input-section">
+                <form>
+                    <div class="form-heading">
+                        <h1>Mortgage Calculator</h1>
+                        <button type="reset">Clear All</button>
+                    </div>
+                        <label for="mortgage-amount">Mortgage Amount</label>
+                        <div class="left-input">
+                            <span class="unit">£</span>
+                            <input type="number" id="mortgage-amount">
+                        </div>
+                    
+                        <label for="mortgage-term">Mortgage Term</label>
+                        <div class="right-input">
+                            <input type="number" id="mortgage-term">
+                            <span class="unit">years</span>
+                        </div>
+                        <label for="interest-rate">Interest Rate</label>
+                        <div class="right-input">
+                            <input type="number" id="interest-rate" step="any">
+                            <span class="unit">%</span>
+                        </div>
+                        <fieldset>
+                            <legend>Mortgage Type</legend>
+                            <label class="radio-box">
+                                <input type="radio" id="repayment" name="mortgage-type">
+                                <span>Repayment</span>
+                            </label>    
+                            <label class="radio-box">    
+                                <input type="radio" id="interest-only" name="mortgage-type">
+                                <span>Interest Only</span>
+                            </label>
+                        </fieldset>
+                    <button type="submit"><img src="/assets/images/icon-calculator.svg" alt=""> Calculate Repayments</button>
+                </form>   
+            </div>
+            <div class="output-section">
+                <img class="calculator-icon" src="/assets/images/illustration-empty.svg">
+                <h2>Results shown here</h2>
+                <p class="instruction-text">Complete the form and click "calculate repayments" to see what your monthly repayments would be.</p>
+                <div class="display-results">
+                    <div class="display-results-text">
+                        <h2>Your results</h2>
+                        <p>
+                            Your results are shown below based on the information you provided. To adjust the results. edit the form and click "calculate repayments" again.
+                        </p>
+                    </div>
+                    <div class="results-card">
+                        <div class="monthly">
+                            <p>Your monthly repayments</p>
+                            <p class="calc-value">&pound;1,791.74</p>
+                        </div>
+                        <p>Total you'll repay over the term</p>
+                        <p class="calc-total">&pound;539,322.94</p>
+                    </div>                    
                 </div>
-                    <label for="mortgage-amount">Mortgage Amount</label>
-                    <div class="left-input">
-                        <span class="unit">£</span>
-                        <input type="number" id="mortgage-amount">
-                    </div>
-                
-                    <label for="mortgage-term">Mortgage Term</label>
-                    <div class="right-input">
-                        <input type="number" id="mortgage-term">
-                        <span class="unit">years</span>
-                    </div>
-                    <label for="interest-rate">Interest Rate</label>
-                    <div class="right-input">
-                        <input type="number" id="interest-rate" step="any">
-                        <span class="unit">%</span>
-                    </div>
-                    <fieldset>
-                        <legend>Mortgage Type</legend>
-                        <label class="radio-box">
-                            <input type="radio" id="repayment" name="mortgage-type">
-                            <span>Repayment</span>
-                        </label>    
-                        <label class="radio-box">    
-                            <input type="radio" id="interest-only" name="mortgage-type">
-                            <span>Interest Only</span>
-                        </label>
-                    </fieldset>
-                <button type="submit"><img src="/assets/images/icon-calculator.svg" alt=""> Calculate Repayments</button>
-            </form>   
-        </div>
-        <div class="output-section">
-            <img class="calculator-icon" src="/assets/images/illustration-empty.svg">
-            <h2>Results shown here</h2>
-            <p class="instruction-text">Complete the form and click "calculate repayments" to see what your monthly repayments would be.</p>
-            <div class="display-results">
-                <div class="display-results-text">
-                    <h2>Your results</h2>
-                    <p>
-                        Your results are shown below based on the information you provided. To adjust the results. edit the form and click "calculate repayments" again.
-                    </p>
-                </div>
-                <div class="results-card">
-                    <div class="monthly">
-                        <p>Your monthly repayments</p>
-                        <p class="calc-value">&pound;1,791.74</p>
-                    </div>
-                    <p>Total you'll repay over the term</p>
-                    <p class="calc-total">&pound;539,322.94</p>
-                </div>                    
             </div>
         </div>
     </div>

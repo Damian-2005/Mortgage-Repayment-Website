@@ -26,6 +26,10 @@ body{
     background-color: var(--white);
     min-height: 100vh;
 }
+.container{
+    display: flex;
+    flex-direction: column;
+}
 form{
     display: flex;
     flex-direction: column;
@@ -50,7 +54,7 @@ button[type="reset"]:hover{
     color: var(--blue4);
 }
 .input-section{
-    margin:20px;
+    height: 100%;
 }
 .right-input,
 .left-input{
@@ -208,5 +212,45 @@ input[type=radio]{
 }
 
 @media(min-width: 750px){
-
+    body{
+        background: hsl(202, 86%, 94%);
+        min-height: 100vh;
+    }
+    .test-container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        width: 100%;
+        padding: 5%;
+    }
+    .container{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        flex-grow: 1;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+    form{
+        flex: 1;
+        background-color: var(--white);
+    }
+    .input-section{
+        padding: 0 30px;
+        gap: 20px;
+    }
+    .input-section,
+    .output-section{
+        width: 50%;
+    }
+    .form-heading{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding-bottom: 30px;
+    }
 }
