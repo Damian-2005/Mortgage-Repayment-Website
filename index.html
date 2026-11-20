@@ -5,50 +5,65 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="./styles.css"></link>
+    <script src="./scripts.js" defer></script>
 </head>
 <body>
     <div class="test-container">
         <div class="container">
             <div class="input-section">
-                <form>
+                <form id="input-form">
                     <div class="form-heading">
                         <h1>Mortgage Calculator</h1>
                         <button type="reset">Clear All</button>
                     </div>
+                    <div class="field">
                         <label for="mortgage-amount">Mortgage Amount</label>
-                        <div class="left-input">
-                            <span class="unit">£</span>
+                        <div class="left-input inputting">
+                            <span class="unit ">£</span>
                             <input type="number" id="mortgage-amount">
                         </div>
-                    
-                        <label for="mortgage-term">Mortgage Term</label>
-                        <div class="right-input">
-                            <input type="number" id="mortgage-term">
-                            <span class="unit">years</span>
+                        <p class="error-message">This field is empty</p>
+                    </div>
+                        <div class="term-interest-container">
+                            <div class="field">
+                            <label for="mortgage-term">Mortgage Term</label>
+                            <div class="right-input inputting">
+                                <input type="number" id="mortgage-term">
+                                <span class="unit ">years</span>
+                            </div>
+                            <p class="error-message">This field is empty</p>
+                            </div>
+                            <div class="field">
+                            <label for="interest-rate">Interest Rate</label>
+                            <div class="right-input inputting">
+                                <input type="number" id="interest-rate" step="any">
+                                <span class="unit ">%</span>
+                            </div>
+                            <p class="error-message">This field is empty</p>
+                            </div>
                         </div>
-                        <label for="interest-rate">Interest Rate</label>
-                        <div class="right-input">
-                            <input type="number" id="interest-rate" step="any">
-                            <span class="unit">%</span>
-                        </div>
-                        <fieldset>
+                        <fieldset class="field">
                             <legend>Mortgage Type</legend>
                             <label class="radio-box">
-                                <input type="radio" id="repayment" name="mortgage-type">
+                                <input type="radio" id="repayment" value="repayment"
+                                name="mortgage-type">
                                 <span>Repayment</span>
                             </label>    
                             <label class="radio-box">    
-                                <input type="radio" id="interest-only" name="mortgage-type">
+                                <input type="radio" id="interest-only"
+                                value="interest-only"name="mortgage-type">
                                 <span>Interest Only</span>
                             </label>
+                            <p class="error-message">This field is empty</p>
                         </fieldset>
-                    <button type="submit"><img src="/assets/images/icon-calculator.svg" alt=""> Calculate Repayments</button>
+                    <button type="submit" id="submit-btn"><img src="/assets/images/icon-calculator.svg" alt=""> Calculate Repayments</button>
                 </form>   
             </div>
             <div class="output-section">
-                <img class="calculator-icon" src="/assets/images/illustration-empty.svg">
-                <h2>Results shown here</h2>
-                <p class="instruction-text">Complete the form and click "calculate repayments" to see what your monthly repayments would be.</p>
+                    <div class="empty-state">                <img class="calculator-icon" src="./assets/images/illustration-empty.svg">
+                        <h2>Results shown here</h2>
+                        <p class="instruction-text">Complete the form and click "calculate repayments" to see what your monthly repayments would be.</p>
+                    </div>
                 <div class="display-results">
                     <div class="display-results-text">
                         <h2>Your results</h2>

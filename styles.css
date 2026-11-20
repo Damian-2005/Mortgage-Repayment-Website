@@ -10,7 +10,7 @@
 }
 @font-face {
     font-family: 'PlusJarkataSans';
-    src: url("/assets/fonts/PlusJakartaSans-VariableFont_wght.ttf");
+    src: url("./assets/fonts/PlusJakartaSans-VariableFont_wght.ttf");
 }
 @font-face {
     font-family: 'PlusJarkataSans2';
@@ -60,7 +60,8 @@ button[type="reset"]:hover{
 .left-input{
     border: 2px solid var(--blue2);
     display: flex;
-    height: 45px;
+    height: 55px;
+    margin-bottom: 10px;
     justify-content: space-between;
     overflow: hidden;
     border-radius: 4px;
@@ -120,8 +121,8 @@ legend{
 }
 fieldset label{
     border: 2px solid var(--blue2);
-    margin-bottom: 10px;
-    height: 45px;
+    margin: 5px 0 10px;
+    height: 50px;
     display: flex;
     align-items: center;
     padding: 20px;
@@ -175,6 +176,7 @@ input[type=radio]{
     font-weight: 600;
 }
 .results-card{
+    display: none;
     background-color: hsla(0, 0%, 0%, 0.25);
     margin: auto;
     border-top: 5px solid var(--lime);
@@ -211,6 +213,41 @@ input[type=radio]{
     border-bottom: 1px solid hsla(203, 41%, 72%, 0.25);
 }
 
+.display-results{
+    display: none;
+}
+.display-results.show { display: block }
+.error-message{
+    color: red;
+    display: none;
+}
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.inputting.invalid{
+    border-color: var(--red);
+}
+.right-input.invalid .unit, .left-input.invalid .unit{
+    background: var(--red);
+    color: white;
+}
+.right-input input::-webkit-inner-spin-button, .left-input input::-webkit-inner-spin-button{
+    -webkit-appearance: none;
+    margin: 0;
+}
+.unit.invalid{
+   background-color: red; 
+   color: white;
+}
+.display-message{
+    display: block;
+}
+
+
+/* Empty State*/
+
 @media(min-width: 750px){
     body{
         background: hsl(202, 86%, 94%);
@@ -230,7 +267,7 @@ input[type=radio]{
         flex-direction: row;
         flex-grow: 1;
         justify-content: center;
-        align-items: center;
+        /* align-items: center; */
         background-color: white;
         border-radius: 20px;
         overflow: hidden;
@@ -240,8 +277,10 @@ input[type=radio]{
         background-color: var(--white);
     }
     .input-section{
+        display: flex;
+        flex-direction: column;
         padding: 0 30px;
-        gap: 20px;
+        gap: 40px;
     }
     .input-section,
     .output-section{
@@ -251,6 +290,13 @@ input[type=radio]{
         display: flex;
         flex-direction: row;
         justify-content: space-between;
-        padding-bottom: 30px;
+        padding: 30px 0;
+    }
+    button[type="submit"]{
+        margin: 15px 0; 
+    }
+    .term-interest-container{
+        display: flex;
+        gap: 10px;
     }
 }
